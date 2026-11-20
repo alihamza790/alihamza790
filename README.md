@@ -1,6 +1,6 @@
 # Ali Hamza
 
-**Backend Engineer | APIs, distributed systems, and event-driven architecture**
+**Software Engineer | APIs, distributed systems, and event-driven architecture**
 
 I'm a backend engineer based in Islamabad, Pakistan. I build APIs and backend services with a focus on clear interfaces, asynchronous processing, dependable data flows, and observability.
 
