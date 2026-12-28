@@ -48,18 +48,7 @@ A two-service architecture using Node.js/Express as an API gateway and Python/Fa
 
 A Node.js and Express application exploring asynchronous vote processing with Apache Kafka, PostgreSQL transactions, idempotent message handling, retry strategies, dead-letter topics, and Redis caching.
 
-### [E-commerce Platform API](https://github.com/alihamza790/ecommerce-platform-api)
-**Backend API Development**
 
-An e-commerce backend project using Express.js, PostgreSQL, Prisma, Redis, RabbitMQ, JWT authentication, and asynchronous email processing.
-
-## Professional Experience
-
-**Web Development and Digital Systems Intern — The Oakworth Group**
-
-*October 2025 – February 2026*
-
-Worked on website maintenance, functionality improvements, hosting, domain configuration, backup management, and troubleshooting website performance and stability issues.
 
 ## Education
 
