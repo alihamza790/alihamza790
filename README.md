@@ -9,7 +9,6 @@ I work primarily with **JavaScript, TypeScript, Node.js, and Python**, developin
 
 My engineering interests include designing service architectures, building event-driven workflows, managing data consistency, optimizing application performance, and implementing observability. I enjoy understanding the engineering decisions behind software systems — from API contracts and database transactions to message processing, failure handling, and operational reliability.
 
-I also have professional internship experience in web development and digital systems, alongside hands-on experience building backend-focused projects.
 
 ## Technical Expertise
 
@@ -50,11 +49,7 @@ A Node.js and Express application exploring asynchronous vote processing with Ap
 
 
 
-## Education
 
-**BS Remote Sensing and GIS**  
-COMSATS University Islamabad  
-2024 – 2028 | Currently in 6th Semester
 
 ## Engineering Interests
 
